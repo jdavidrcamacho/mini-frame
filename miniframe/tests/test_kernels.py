@@ -1,5 +1,5 @@
-from miniframe.kernels import *
+from miniframe.kernels import SquaredExponential
 
 
 def test_SE():
-    assert True
+    assert SquaredExponential(1.0, 0.0)(0.0) == 1.0

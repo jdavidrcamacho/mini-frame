@@ -77,6 +77,11 @@ celerybeat-schedule
 
 # dotenv
 .env
+.venv/
+
+# Example outputs
+examples/output/
+*.p
 
 # virtualenv
 venv/
