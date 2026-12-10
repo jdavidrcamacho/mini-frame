@@ -18,8 +18,17 @@ conclusions.
 ---
 ## Installation
 
-mini-frame requires Python 3.11–3.14 and uses
-[Poetry](https://python-poetry.org/) for dependency management:
+mini-frame requires Python 3.11–3.14. Once the release is available on PyPI,
+install it with:
+
+```bash
+python -m pip install miniframe
+```
+
+To install the optional dependencies used by the examples, run
+`python -m pip install "miniframe[examples]"`.
+
+For development from a checkout, use [Poetry](https://python-poetry.org/):
 
 ```bash
 poetry install
